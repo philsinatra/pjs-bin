@@ -44,8 +44,8 @@ if [[ ${fmt_response:0:1} =~ ^[Pp]$ ]]; then
         prettier \
         oxlint \
         postcss postcss-html \
-        stylelint stylelint-config-html stylelint-config-recommended \
-        stylelint-config-standard stylelint-config-alphabetical-order \
+        stylelint@^17 stylelint-config-html stylelint-config-recommended@^18 \
+        stylelint-config-standard@^40 stylelint-config-alphabetical-order \
         stylelint-value-no-unknown-custom-properties stylelint-order
 else
     npm install --save-dev --save-exact \
@@ -53,8 +53,8 @@ else
         oxlint \
         lint-staged \
         postcss postcss-html \
-        stylelint stylelint-config-html stylelint-config-recommended \
-        stylelint-config-standard stylelint-config-alphabetical-order \
+        stylelint@^17 stylelint-config-html stylelint-config-recommended@^18 \
+        stylelint-config-standard@^40 stylelint-config-alphabetical-order \
         stylelint-value-no-unknown-custom-properties stylelint-order
 fi
 
