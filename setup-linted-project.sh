@@ -17,7 +17,7 @@ if [ ! -d "$config_dir" ]; then
 fi
 
 initial_pwd=$(pwd)
-project_pwd="$HOME/Work"
+project_pwd="$HOME/Projects"
 project_name="project"
 if [ "$project_name" = "project" ]; then
     project_name="${project_name}-$(date +%Y%m%d%H%M)"
