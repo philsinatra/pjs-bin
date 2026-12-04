@@ -266,9 +266,9 @@
   interpolate-size: allow-keywords;
   overflow-x: hidden;
   scroll-behavior: smooth;
+  text-autospace: ideograph-alpha ideograph-numeric;
   text-size-adjust: 100%;
   text-spacing-trim: trim-start;
-  text-autospace: ideograph-alpha ideograph-numeric;
   touch-action: manipulation;
 
   @media (width >= 1024px) {
@@ -301,13 +301,15 @@
   box-sizing: inherit;
   grid-area: 1 / 1 / 1 / 1;
   min-width: 0;
-  text-box: trim-both caps alphabetic;
+  text-box: trim-both cap alphabetic;
 }
 
 @view-transition {
   navigation: auto;
-  
-  @media (prefers-reduced-motion: reduce) {
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
     navigation: none;
   }
 }
@@ -432,7 +434,7 @@ svg use {
 }
 
 .visually-hidden {
-  clip-path: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
   height: 1px;
   overflow: hidden;
   position: absolute;

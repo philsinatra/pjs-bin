@@ -43,7 +43,7 @@ npm install --save-dev --save-exact \
     postcss postcss-html \
     stylelint stylelint-config-html stylelint-config-recommended \
     stylelint-config-standard stylelint-config-alphabetical-order \
-    stylelint-value-no-unknown-custom-properties stylelint-order
+    stylelint-value-no-unknown-custom-properties@^6 stylelint-order
 
 cp "$config_dir/.htmlhintrc" .htmlhintrc
 cp "$config_dir/.stylelintrc.json" .stylelintrc.json
